@@ -3,7 +3,7 @@
 2. Prostate TAN RNA-Seq: https://oncoscape-next.vercel.app/dataset/prostate-tan-v2
 3. LuCaP + Prostate TAN batch corrected RNA-Seq: https://oncoscape-next.vercel.app/dataset/prostate-tan-lucap-v2
 
-<sub>Note: ComBat-seq used for batch correction.  Differentional expression (DE) of batch-corrected data should be evaluated with caught - better to perform DE within a batch.</sub>
+<sub>Note: ComBat-seq used for batch correction.  Differentional expression (DE) of batch-corrected data should be evaluated with caution - better to perform DE within a batch.</sub>
 
 ## [Fred Hutch cBioPortal](https://cbioportal.fredhutch.org/)
 1. [LuCaP WGS and RNA-Seq Summary](https://cbioportal.fredhutch.org/study/summary?id=prostate_lucap_2026)
